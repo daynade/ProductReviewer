@@ -8,6 +8,7 @@ public class ProductDB {
         Product myProduct = null;
         Book myBook = null;
         Software mySoftware = null;
+        Music myMusic = null;
         if (productCode.equalsIgnoreCase("java")) {
             myBook = new Book();
             myBook.setCode(productCode);
@@ -43,13 +44,30 @@ public class ProductDB {
             mySoftware.setPrice(57.50);
             mySoftware.setVersion("Eclipse Neon");
             myProduct = mySoftware;
-        } else if (productCode.equalsIgnoreCase("oracle")) {
-            mySoftware = new Software();
-            mySoftware.setCode(productCode);
-            mySoftware.setDescription("Latest MySQL");
-            mySoftware.setPrice(54.50);
-            mySoftware.setVersion("Oracle 3.0");
-            myProduct = mySoftware;
+        } else if (productCode.equalsIgnoreCase("PINK")) {
+            myMusic = new Music();
+            myMusic.setCode(productCode);
+            myMusic.setDescription("Wish you were here");
+            myMusic.setPrice(8.00);
+            myMusic.setArtist("Pink Floyd");
+            myMusic.setLabel("Columbia group");
+            myProduct = myMusic;
+        }  else if (productCode.equalsIgnoreCase("pnd")) {
+            myMusic = new Music();
+            myMusic.setCode(productCode);
+            myMusic.setDescription("Self Titled");
+            myMusic.setPrice(8.00);
+            myMusic.setArtist("PARTYNEXTDOOR");
+            myMusic.setLabel("OVO");
+            myProduct = myMusic;
+        } else if (productCode.equalsIgnoreCase("rema")) {
+            myMusic = new Music();
+            myMusic.setCode(productCode);
+            myMusic.setDescription("HEIS");
+            myMusic.setPrice(8.00);
+            myMusic.setArtist("Rema");
+            myMusic.setLabel("Jonzing World");
+            myProduct = myMusic;
         }
 
         return myProduct;
